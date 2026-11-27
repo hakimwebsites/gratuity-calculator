@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>UAE Leave Salary Calculator 2026 | Annual Leave Pay and Payout</title>
+<meta name="description" content="Free UAE leave salary calculator: leave pay for annual leave you take and cash payout for unused leave under Federal Decree-Law No. 33 of 2021.">
+<meta name="theme-color" content="#0b2a4a">
+<link rel="canonical" href="https://hakimwebsites.github.io/gratuity-calculator/leave-salary-calculator.html">
+<meta property="og:type" content="article">
+<meta property="og:title" content="UAE Leave Salary Calculator 2026 | Annual Leave Pay and Payout">
+<meta property="og:description" content="Free UAE leave salary calculator: leave pay for annual leave you take and cash payout for unused leave under Federal Decree-Law No. 33 of 2021.">
+<meta property="og:url" content="https://hakimwebsites.github.io/gratuity-calculator/leave-salary-calculator.html">
+<meta property="og:site_name" content="UAE Gratuity Calculator">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://hakimwebsites.github.io/gratuity-calculator/"},{"@type":"ListItem","position":2,"name":"Leave Salary Calculator","item":"https://hakimwebsites.github.io/gratuity-calculator/leave-salary-calculator.html"}]}</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<nav class="site-nav" aria-label="Main"><div class="wrap">
+  <a class="brand" href="index.html">UAE Gratuity Calculator</a>
+  <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="navLinks">Menu</button>
+  <div class="links" id="navLinks"><a href="index.html">Home</a><a href="index.html#calculator">Gratuity</a><a href="leave-salary-calculator.html" aria-current="page">Leave Salary</a><a href="notice-period-calculator.html">Notice Period</a><a href="https://hakimwebsites.github.io/salary-calculator/">Salary Calculator</a><a href="guides/">Guides</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
+</div></nav>
+<main class="wrap" id="main"><article class="block prose" style="border:0"><p class="crumbs"><a href="index.html">Home</a> &rsaquo; Leave Salary Calculator</p><h1>UAE Leave Salary Calculator</h1><p>Work out leave pay for annual leave you are taking, or the cash payout for unused annual leave when your job ends, under Federal Decree-Law No. 33 of 2021 (Article 29). Free, runs in your browser.</p>
+<div class="card" style="margin:18px 0"><form id="toolForm" novalidate><span id="leaveForm" hidden></span><div class="field"><label for="category">Employment category</label><select id="category"><option value="private">Private sector (federal labour law)</option><option value="other">DIFC, ADGM, government, domestic worker or special scheme</option></select><p class="hint">Only federal private-sector employment is covered. Other categories follow different rules.</p></div>
+<div class="tabs" role="tablist" aria-label="Leave calculation type"><button type="button" id="modeTaking" role="tab" class="active" aria-selected="true">Leave I am taking</button><button type="button" id="modeEos" role="tab" aria-selected="false">Unused leave when leaving</button></div>
+<div class="field"><label for="lsBasic">Monthly basic salary (AED)</label><input id="lsBasic" type="number" min="0" step="0.01" inputmode="decimal" placeholder="e.g. 6000"><p class=hint>Basic wage only, without allowances.</p><p class="err" id="err-lsBasic" role="alert"></p></div>
+<div id="totalField"><div class="field"><label for="lsTotal">Total monthly wage incl. allowances (optional)</label><input id="lsTotal" type="number" min="0" step="0.01" inputmode="decimal" placeholder="e.g. 9000"><p class=hint>Used for leave you take, because the law pays "the wage". Leave empty to use basic only.</p><p class="err" id="err-lsTotal" role="alert"></p></div></div>
+<div id="takingFields"><div class="field"><label for="lsDays">Leave days</label><input id="lsDays" type="number" min="1" max="365" step="1" inputmode="numeric" placeholder="e.g. 10"><p class=hint>Calendar days of paid annual leave.</p><p class="err" id="err-lsDays" role="alert"></p></div></div>
+<div id="eosFields" hidden><div class="grid2"><div class="field"><label for="lsStart">Employment start date</label><input id="lsStart" type="date"  placeholder=""><p class="err" id="err-lsStart" role="alert"></p></div><div class="field"><label for="lsEnd">Last working date</label><input id="lsEnd" type="date"  placeholder=""><p class="err" id="err-lsEnd" role="alert"></p></div></div><div class="field"><label for="lsTaken">Leave days already taken (optional)</label><input id="lsTaken" type="number" min="0" step="0.5" inputmode="decimal" placeholder="0"><p class=hint>Paid annual leave you have already used and been paid for.</p><p class="err" id="err-lsTaken" role="alert"></p></div></div>
+<p class="form-error" id="formError" role="alert"></p><div class="btns"><button class="btn primary" type="submit">Calculate</button><button class="btn ghost" type="button" id="resetBtn">Reset</button></div></form><section class="results" id="results" hidden aria-live="polite"><h2>Result</h2><div class="big" id="finalAmount"></div><div id="breakdown"></div><div class="explain" id="explain"></div><div class="btns actions"><button class="btn ghost" type="button" id="printBtn">Print / Save as PDF</button></div></section></div><aside class="ad-slot" id="ad-leave-mid" aria-label="Advertisement"><!-- AdSense unit goes here --></aside>
+<h2>How leave pay is worked out</h2>
+<ul><li><strong>Entitlement:</strong> 30 days of paid annual leave for each year of service, or 2 days per month once you have completed six months but not a full year.</li>
+<li><strong>Leave you take:</strong> Article 29 pays you "the wage" for the leave period. The law defines wage as basic salary plus allowances, so the calculator uses your total wage if you enter it. Daily rate = monthly wage &divide; 30.</li>
+<li><strong>Unused leave when you leave:</strong> paid in cash at the <em>basic</em> wage (Cabinet Resolution No. 1 of 2022, Article 19), including a pro rata share for the final part year.</li></ul>
+<h2>Worked examples</h2>
+<p><strong>Taking 10 days.</strong> Basic AED 6,000, total wage AED 9,000. Daily rate 9,000 &divide; 30 = 300, so 10 days = <strong>AED 3,000</strong> (basic only would give AED 2,000).</p>
+<p><strong>Unused leave at the end.</strong> Basic AED 6,000, 1 January 2024 to 31 December 2024, 10 days taken. Accrued 30 days, balance 20. Daily basic 200, so payout = <strong>AED 4,000</strong>.</p>
+<h2>What this calculator does not cover</h2><p>Service under six months, carry-forward agreements, employer leave records, and non-federal categories (DIFC, ADGM, government, domestic workers) are not calculated. Your employer's leave balance records should be compared with the result. Also see the <a href="guides/how-is-gratuity-calculated.html">gratuity guide</a> and the <a href="index.html#calculator">gratuity calculator</a>.</p>
+<h2>Frequently asked questions</h2><details><summary>Is leave salary based on basic or total salary?</summary><p>It depends on the situation. Pay for leave you take is "the wage", which includes allowances under the contract. Cash payment for unused leave on leaving is calculated on basic wage.</p></details><details><summary>Do I get paid for unused leave if I resign?</summary><p>Yes. Unused annual leave is paid when service ends, including leave accrued in the final part year. The calculator needs at least six completed months of service.</p></details><details><summary>What if I took more leave than I accrued?</summary><p>The balance is negative and the calculator shows no payout. Your employer may treat it differently under your contract, so check with them.</p></details><details><summary>Why does the daily rate divide by 30?</summary><p>The calculators use a 30-day month for daily wage, the same convention used for gratuity.</p></details>
+<h2>Official sources</h2><ul><li><a href="https://uaelegislation.gov.ae/en/legislations/1541" rel="noopener">Federal Decree-Law No. 33 of 2021 (UAE Legislation)</a></li><li><a href="https://mohre.gov.ae/assets/download/c93e7702/federal-decree-law-no-33-of-2021-eng.aspx" rel="noopener">MOHRE: Federal Decree-Law No. 33 of 2021 Q&amp;A (English)</a></li><li><a href="https://u.ae/en/information-and-services/jobs/employment-in-the-private-sector/types-of-leaves-and-entitlements-in-the-private-sector/annual-leave" rel="noopener">u.ae: Annual leave in the private sector</a></li></ul><p class="hint">Legal information last reviewed: 26 November 2026. Estimates only, not legal advice. See the <a href="disclaimer.html">Disclaimer</a>.</p></article></main>
+<footer><div class="wrap">
+  <p><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a><a href="disclaimer.html">Disclaimer</a><a href="sitemap.xml">Sitemap</a></p>
+  <p>&copy; 2026 UAE Gratuity Calculator. Independent estimates only, not legal advice.</p>
+</div></footer>
+<script src="config.js" defer></script><script src="script.js" defer></script><script src="tools.js" defer></script>
+</body>
+</html>
