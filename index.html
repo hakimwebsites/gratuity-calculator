@@ -16,27 +16,25 @@
 <link rel="stylesheet" href="style.css">
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
-{"@type":"WebApplication","name":"UAE Gratuity Calculator","url":"https://hakimwebsites.github.io/gratuity-calculator/","applicationCategory":"FinanceApplication","operatingSystem":"Any","inLanguage":"en","offers":{"@type":"Offer","price":"0","priceCurrency":"AED"},"description":"Free estimate of UAE end of service gratuity for private-sector employees under Federal Decree-Law No. 33 of 2021."},
-{"@type":"FAQPage","mainEntity":[
-{"@type":"Question","name":"How is UAE gratuity calculated?","acceptedAnswer":{"@type":"Answer","text":"For eligible private-sector employees, gratuity is 21 days of basic wage for each of the first five years and 30 days for each year after that, with partial years counted pro rata, and a maximum of two years' wage."}},
-{"@type":"Question","name":"Is gratuity paid if I resign?","acceptedAnswer":{"@type":"Answer","text":"Under Federal Decree-Law No. 33 of 2021 there is no resignation-based reduction. Employees need at least one year of continuous service."}},
-{"@type":"Question","name":"Is gratuity calculated on basic or total salary?","acceptedAnswer":{"@type":"Answer","text":"It is calculated on the last basic wage, excluding allowances."}}]}]}
+{"@type":"WebApplication","name":"UAE Gratuity Calculator","url":"https://hakimwebsites.github.io/gratuity-calculator/","applicationCategory":"FinanceApplication","operatingSystem":"Any","inLanguage":"en","offers":{"@type":"Offer","price":"0","priceCurrency":"AED"},"description":"Free estimate of UAE end of service gratuity for private-sector employees under Federal Decree-Law No. 33 of 2021."}]}
 </script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 <nav class="site-nav" aria-label="Main"><div class="wrap">
-  <a class="brand" href="#top">UAE Gratuity Calculator</a>
-  <a href="#how">How it works</a><a href="#faq">FAQ</a><a href="#about">About</a><a href="#contact">Contact</a>
-  <a href="https://hakimwebsites.github.io/salary-calculator/">Salary Calculator</a>
+  <a class="brand" href="index.html">UAE Gratuity Calculator</a>
+  <button class="menu-btn" id="menuBtn" type="button" aria-expanded="false" aria-controls="navLinks">Menu</button>
+  <div class="links" id="navLinks"><a href="index.html">Home</a><a href="index.html#calculator">Gratuity</a><a href="leave-salary-calculator.html">Leave Salary</a><a href="notice-period-calculator.html">Notice Period</a><a href="https://hakimwebsites.github.io/salary-calculator/">Salary Calculator</a><a href="guides/">Guides</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
 </div></nav>
 
 <header class="hero" id="top">
-  <h1>UAE Gratuity Calculator (End of Service) 2026</h1>
-  <p>Estimate your end of service gratuity for private-sector employment under Federal Decree-Law No. 33 of 2021. Free, instant, nothing is stored.</p>
+  <h1>UAE Gratuity Calculator &ndash; Calculate Your End-of-Service Benefits</h1>
+  <p>Calculate your estimated UAE end-of-service gratuity based on your basic salary and employment period. Get a transparent breakdown using applicable UAE employment rules.</p>
+  <p style="margin-top:18px"><a class="btn primary" href="#calculator" style="text-decoration:none">Calculate My Gratuity</a></p>
 </header>
 
-<main class="wrap">
-<div class="calc card">
+<main class="wrap" id="main">
+<div class="calc card" id="calculator">
   <form id="calcForm" novalidate>
     <div class="field">
       <label for="category">Employment category</label>
@@ -109,6 +107,11 @@
   </section>
 </div>
 
+<aside class="ad-slot" id="ad-after-calculator" aria-label="Advertisement"><!-- AdSense unit goes here --></aside>
+<section class="block" id="steps"><h2>How it works</h2><ol>
+<li><strong>Enter your details.</strong> Basic salary plus your dates or years of service.</li>
+<li><strong>We apply the rules.</strong> 21 days a year for the first five, 30 after, pro rata for part years.</li>
+<li><strong>Get a breakdown.</strong> See each step, the two-year cap check, and print or share it.</li></ol></section>
 <section class="block" id="how">
   <h2>How UAE gratuity works</h2>
   <p>End of service gratuity is a lump sum paid when a job ends. For private-sector employees covered by Federal Decree-Law No. 33 of 2021 (Article 51), it depends on your last basic wage and your continuous service.</p>
@@ -139,9 +142,10 @@
     <li><a href="https://uaelegislation.gov.ae/en/legislations/1541" rel="noopener">Federal Decree-Law No. 33 of 2021 (UAE Legislation portal)</a></li>
     <li><a href="https://www.mohre.gov.ae" rel="noopener">Ministry of Human Resources and Emiratisation (MOHRE)</a></li>
   </ul>
-  <p class="hint">Legal information last reviewed: 20 November 2026.</p>
+  <p class="hint">Legal information last reviewed: 26 November 2026.</p>
 </section>
 
+<aside class="ad-slot" id="ad-mid-content" aria-label="Advertisement"><!-- AdSense unit goes here --></aside>
 <section class="block" id="faq">
   <h2>Frequently asked questions</h2>
   <details><summary>How is UAE gratuity calculated?</summary><p>For eligible private-sector employees, 21 days of basic wage for each of the first five years and 30 days for each year after that, with partial years counted pro rata, and a maximum of two years' wage.</p></details>
@@ -153,21 +157,17 @@
   <details><summary>How is the 2026 calculation different?</summary><p>The formula has been the same since the 2022 labour law took effect. We re-check this page regularly, see the review date above.</p></details>
 </section>
 
-<section class="block" id="about">
-  <h2>About this site</h2>
-  <p>UAE Gratuity Calculator is an independent, free tool built to help employees understand their end of service entitlement. It is not affiliated with any UAE government body, law firm or employer, and does not provide legal advice.</p>
-</section>
-
-<section class="block" id="contact">
-  <h2>Contact</h2>
-  <p>Found an error or have a suggestion? Email <a href="mailto:hakimwebsites.ug@gmail.com">hakimwebsites.ug@gmail.com</a>.</p>
-</section>
+<section class="block" id="related"><h2>Related calculators and guides</h2><ul>
+<li><a href="https://hakimwebsites.github.io/salary-calculator/">UAE Salary Calculator</a>: work out your basic salary from a total package.</li>
+<li><a href="leave-salary-calculator.html">UAE Leave Salary Calculator</a>: leave pay and unused leave payout.</li><li><a href="notice-period-calculator.html">UAE Notice Period Calculator</a>: last working day and notice rules.</li><li><a href="guides/">UAE employment and gratuity guides</a></li></ul>
+<p class="hint">An overtime calculator is planned once its rules are verified.</p></section>
+<aside class="ad-slot" id="ad-bottom" aria-label="Advertisement"><!-- AdSense unit goes here --></aside>
 </main>
 
 <footer><div class="wrap">
-  <p><a href="privacy.html">Privacy Policy</a><a href="disclaimer.html">Disclaimer</a><a href="https://hakimwebsites.github.io/salary-calculator/">Salary Calculator</a></p>
-  <p>&copy; <span id="yearNow">2026</span> UAE Gratuity Calculator. Estimates only, not legal advice.</p>
+  <p><a href="about.html">About</a><a href="contact.html">Contact</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a><a href="disclaimer.html">Disclaimer</a><a href="sitemap.xml">Sitemap</a></p>
+  <p>&copy; 2026 UAE Gratuity Calculator. Independent estimates only, not legal advice.</p>
 </div></footer>
-<script src="script.js"></script>
+<script src="config.js" defer></script><script src="script.js" defer></script>
 </body>
 </html>
