@@ -97,10 +97,18 @@ function formatYears(y) {
   return y.toFixed(2) + ' years (about ' + whole + ' yr ' + months + ' mo)';
 }
 
-if (typeof module !== 'undefined') module.exports = { parseDate: parseDate, serviceYearsBetween: serviceYearsBetween, computeGratuity: computeGratuity, validateAndCalculate: validateAndCalculate };
+if (typeof module !== 'undefined') module.exports = { round2: round2, formatAED: formatAED, parseDate: parseDate, serviceYearsBetween: serviceYearsBetween, computeGratuity: computeGratuity, validateAndCalculate: validateAndCalculate };
 
 /* ---------- Page behaviour ---------- */
 if (typeof document !== 'undefined') {
+  document.addEventListener('DOMContentLoaded', function () {
+    var cfg = window.SITE_CONFIG || {};
+    document.querySelectorAll('.js-email').forEach(function (a) {
+      if (cfg.contactEmail) { a.href = 'mailto:' + cfg.contactEmail; a.textContent = cfg.contactEmail; } else { a.textContent = '[email not configured yet]'; }
+    });
+    var mb = document.getElementById('menuBtn');
+    if (mb) mb.addEventListener('click', function () { var o = document.getElementById('navLinks').classList.toggle('open'); mb.setAttribute('aria-expanded', o); });
+  });
   var $ = function (id) { return document.getElementById(id); };
   var mode = 'dates', lastText = '';
   var BLOCKED = {
@@ -182,6 +190,7 @@ if (typeof document !== 'undefined') {
   }
 
   document.addEventListener('DOMContentLoaded', function () {
+    if (!$('calcForm')) return;
     $('modeDates').addEventListener('click', function () { setMode('dates'); });
     $('modeYears').addEventListener('click', function () { setMode('years'); });
     $('calcForm').addEventListener('submit', function (e) { e.preventDefault(); calculate(); });
@@ -193,7 +202,6 @@ if (typeof document !== 'undefined') {
       if (navigator.share) navigator.share(data).catch(function () {}); else copyText(lastText + ' ' + data.url, $('shareBtn'));
     });
     $('category').addEventListener('change', function () { if (BLOCKED[$('category').value]) calculate(); });
-    var today = new Date().toISOString().slice(0, 10); $('yearNow').textContent = today.slice(0, 4);
     setMode('dates');
   });
 }
